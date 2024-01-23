@@ -13,7 +13,7 @@ dit is een voorbeeld van de layout van de website en hoe het eruit gaat zien op 
 
 dit is een voorbeeld van hoe de website eruit gaat zien op een mobile device, bij deze versie van de website is layout anders verdeeld dan op de desktop versie.
 
-we hebben van onze opdrachtgever al een ontwerp gekregen die we moeten bouwen voor ze dit maakt het werkproces al wat makkelijker omdat we al weten wat de opdrachtgever precies wilt hebben en in visie heeft.
+we hebben van onze opdrachtgever al een ontwerp gekregen die we moeten bouwen voor ze, dit maakt het werkproces al wat makkelijker omdat we al weten wat de opdrachtgever precies wilt hebben en in wat hij in visie heeft.
 
 ## Desktop versie
 
