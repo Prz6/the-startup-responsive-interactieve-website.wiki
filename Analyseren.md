@@ -21,5 +21,5 @@ Dingen die de website moet kunnen:
 * Lijst met activiteiten  niet geschikt voor deze temperatuur.
 * Maak bovenaan een blok dat de huidige temperatuur in Celsius en een korte beschrijving van het weer weergeeft.
 
-* 
+
 
