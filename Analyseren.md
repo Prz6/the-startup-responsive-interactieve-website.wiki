@@ -13,6 +13,7 @@ General Guidelines :
 * de layout van de website is 1440px, we mogen dit niet veranderen.
 * het gebruik maken van een grid systeem.
 
+
 Dingen die de website moet kunnen:
 * Hij moet responsive zijn en werken  op mobiel en Desktop devices.
 * Zelf een tablet design maken.
