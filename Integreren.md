@@ -1,1 +1,1 @@
-De website heb ik live gezet via github je kan hier een link vinden naar dit project. [Project](https://prz6.github.io/the-startup-responsive-interactieve-website/index.html)
+De website heb ik live gezet via github je kan hier een link vinden om het [Project](https://prz6.github.io/the-startup-responsive-interactieve-website/index.html) te zien.
